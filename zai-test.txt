@@ -1,0 +1,1 @@
+z.ai connection test — this file can be deleted (and the whole zai-permission-test branch too).
